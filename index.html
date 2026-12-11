@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manelson Farestil — Graphic Designer | UI/UX | Web Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#accueil" class="brand">MANELSON<span>.DEV</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#projets">Projets</a>
+        <a href="#competences">Compétences</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#contact" class="btn-nav">Contact</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">Disponible •Design &amp; Projets Web</span>
+          <h1>Manelson Farestil</h1>
+          <h2>Graphic Designer &bull; UI/UX Designer &bull; Web Developer</h2>
+          <p>
+            Informaticien et créatif basé à Pétion-Ville. Je conçois des identités visuelles percutantes, 
+            des interfaces UI/UX minimalistes et des applications web complètes (HTML5, CSS3, JS, PHP, MariaDB).
+          </p>
+          <div class="hero-actions">
+            <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+            <a href="https://hibou-tech.alwaysdata.net" target="_blank" rel="noopener" class="btn btn-outline">
+              Visiter HIBOU-STORE ↗
+            </a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="stat-box">
+            <strong>Full-Stack &amp; UI</strong>
+            <span>HTML5 • CSS3 • JS • PHP • MariaDB</span>
+          </div>
+          <div class="stat-box">
+            <strong>Graphic Design</strong>
+            <span>Logos • Identité Visuelle • Canva</span>
+          </div>
+          <div class="stat-box">
+            <strong>Systèmes &amp; Équipe</strong>
+            <span>Hibou-tech • GPC Loto • FM Système</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projets" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Projets &amp; Collaborations</h2>
+          <div class="filters" role="group" aria-label="Filtrer les projets">
+            <button class="filter-btn active" data-filter="all">Tout</button>
+            <button class="filter-btn" data-filter="web">Développement Web</button>
+            <button class="filter-btn" data-filter="uiux">UI/UX Design</button>
+            <button class="filter-btn" data-filter="graphic">Graphic Design</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="card" data-category="web uiux graphic" data-project="hibou">
+            <div class="card-tag">Créateur • En ligne</div>
+            <h3>HIBOU-STORE &amp; Hiboulotto</h3>
+            <p>
+              Écosystème web e-commerce et gestion commerciale : identité visuelle complète, 
+              interfaces épurées, architecture PHP/MariaDB et mode Progressive Web App (PWA).
+            </p>
+            <div class="tags">
+              <span>PHP</span><span>MariaDB</span><span>PWA</span><span>UI/UX</span><span>Canva</span>
+            </div>
+            <div class="card-actions">
+              <a href="https://hibou-tech.alwaysdata.net" target="_blank" rel="noopener" class="link-primary">Site en direct ↗</a>
+              <button class="link-detail" data-open="hibou">Détails</button>
+            </div>
+          </article>
+
+          <article class="card" data-category="web uiux" data-project="gpcloto">
+            <div class="card-tag collab">Collaborateur</div>
+            <h3>GPC Loto &amp; Système Loto</h3>
+            <p>
+              Contribution collaborative sur l'ergonomie des écrans opérateurs, tableaux de bord 
+              de supervision et intégration web responsive pour systèmes de loterie.
+            </p>
+            <div class="tags">
+              <span>UI/UX</span><span>HTML5/CSS3</span><span>JavaScript</span><span>PHP/MySQL</span>
+            </div>
+            <div class="card-actions">
+              <button class="link-detail" data-open="gpcloto">Voir la mission</button>
+            </div>
+          </article>
+
+          <article class="card" data-category="web uiux" data-project="fmsysteme">
+            <div class="card-tag collab">Collaborateur</div>
+            <h3>FM Système</h3>
+            <p>
+              Collaboration à la conception d'interfaces claires et au développement de fonctionnalités 
+              web pour la gestion applicative et le traitement quotidien des données.
+            </p>
+            <div class="tags">
+              <span>Architecture UI</span><span>Front-End</span><span>Back-End</span><span>Tests</span>
+            </div>
+            <div class="card-actions">
+              <button class="link-detail" data-open="fmsysteme">Voir la mission</button>
+            </div>
+          </article>
+
+          <article class="card" data-category="graphic" data-project="maranatha">
+            <div class="card-tag">En cours</div>
+            <h3>Communication Visuelle — Maranatha Meyotte</h3>
+            <p>
+              Création d'affiches, supports visuels, présentations multimédias projetées en direct et 
+              support informatique bureautique pour l'église et l'école communautaire.
+            </p>
+            <div class="tags">
+              <span>Canva</span><span>Présentations</span><span>Support IT</span><span>Bureautique</span>
+            </div>
+            <div class="card-actions">
+              <button class="link-detail" data-open="maranatha">Voir le rôle</button>
+            </div>
+          </article>
+
+          <article class="card" data-category="graphic uiux" data-project="branding">
+            <div class="card-tag">Freelance</div>
+            <h3>Identités Visuelles &amp; Logos</h3>
+            <p>
+              Conception de logos, chartes graphiques et maquettes visuelles sur mesure pour clients 
+              et marques, de la consultation initiale jusqu'à la livraison finale.
+            </p>
+            <div class="tags">
+              <span>Logos</span><span>Infographie</span><span>Branding</span><span>Maquettage</span>
+            </div>
+            <div class="card-actions">
+              <button class="link-detail" data-open="branding">Voir le rôle</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="competences" class="section alt-bg">
+      <div class="container">
+        <h2>Compétences &amp; Outils</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Graphic Design &amp; Branding</h3>
+            <p>Création de logos, chartes graphiques, affiches, infographie, présentations visuelles et visuels numériques sous Canva.</p>
+          </div>
+          <div class="skill-card">
+            <h3>UI/UX Design</h3>
+            <p>Maquettage d'interfaces utilisateurs épurées, ergonomie mobile/desktop (responsive) et navigation intuitive.</p>
+          </div>
+          <div class="skill-card">
+            <h3>Développement Web</h3>
+            <p>HTML5, CSS3, JavaScript, PHP, bases de données MariaDB &amp; MySQL, tableaux de bord et Progressive Web Apps (PWA).</p>
+          </div>
+          <div class="skill-card">
+            <h3>Collaboration &amp; Bureautique</h3>
+            <p>Travail en équipe projet, relation client, formation informatique et maîtrise de Word, Excel, PowerPoint et Access.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="parcours" class="section">
+      <div class="container">
+        <h2>Parcours &amp; Certifications</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="time">En cours</span>
+            <h3>Technicien Informatique Bureautique &amp; Présentant Visuel</h3>
+            <p>Église Maranatha par la Foi / Maranatha École Communautaire de Meyotte</p>
+          </div>
+          <div class="timeline-item">
+            <span class="time">2025 – 2026</span>
+            <h3>Certificat en Infographie</h3>
+            <p>Ghosty Académie</p>
+          </div>
+          <div class="timeline-item">
+            <span class="time">2023 – 2024</span>
+            <h3>Certificat en Infographie</h3>
+            <p>Westa Brand</p>
+          </div>
+          <div class="timeline-item">
+            <span class="time">2022 – 2023</span>
+            <h3>Formateur en Informatique &amp; Certificats Techniques</h3>
+            <p>Formateur chez Arpanet, Cyberini &amp; Innovation Institute • Certificats en Informatique bureautique et Carrelage (Innovation Institute)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt-bg">
+      <div class="container contact-box">
+        <div>
+          <h2>Travaillons ensemble</h2>
+          <p>Disponible pour rejoindre ou collaborer sur vos projets web et graphiques.</p>
+          <ul class="contact-list">
+            <li><strong>Adresse :</strong> Pétion-Ville, Meyotte, 27 rue Chardonière</li>
+            <li><strong>Téléphone :</strong> <a href="tel:+50935497226">+509 3549 7226</a> / <a href="tel:+50944817219">4481 7219</a> / <a href="tel:+50939087232">3908 7232</a></li>
+            <li><strong>E-mail :</strong> <a href="mailto:manelsonfarestil242@gmail.com">manelsonfarestil242@gmail.com</a></li>
+            <li><strong>Plateforme Web :</strong> <a href="https://hibou-tech.alwaysdata.net" target="_blank" rel="noopener">hibou-tech.alwaysdata.net</a></li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <input type="text" id="senderName" placeholder="Votre nom ou entreprise" required>
+          <input type="email" id="senderEmail" placeholder="Votre e-mail" required>
+          <textarea id="senderMessage" rows="4" placeholder="Votre message ou proposition de poste..." required></textarea>
+          <button type="submit" class="btn btn-primary">Envoyer par e-mail</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Manelson Farestil — Graphic Designer • UI/UX Designer • Web Developer</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="projectModal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Fermer">✕</button>
+      <span class="card-tag" id="modalTag"></span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <ul id="modalBullets"></ul>
+      <div id="modalLinkWrap"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script
